@@ -29,7 +29,7 @@ Sources
    
 feeder.py
    │
-   ▼
+   
 Couche Bronze — HDFS
 Données brutes converties en Parquet partitionné
    │
