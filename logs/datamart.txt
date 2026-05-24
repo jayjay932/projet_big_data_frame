@@ -1,0 +1,218 @@
+2026-05-05 11:16:51 [INFO] ==================================================
+2026-05-05 11:16:51 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-05 11:16:51 [INFO] ==================================================
+2026-05-05 11:16:55 [INFO] Lecture depuis Hive : silver_db.transport_enrichi
+2026-05-05 11:17:05 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-05 11:17:09 [INFO] Silver charge : 0 lignes
+2026-05-05 11:17:09 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-05 11:17:16 [INFO] DM1 construit : 0 lignes
+2026-05-05 11:17:16 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-05 11:17:16 [ERROR] DATAMART - Erreur : 'DataFrame' object has no attribute 'sparkSession'
+2026-05-05 11:20:59 [INFO] ==================================================
+2026-05-05 11:20:59 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-05 11:20:59 [INFO] ==================================================
+2026-05-05 11:21:04 [INFO] Lecture depuis Hive : silver_db.transport_enrichi
+2026-05-05 11:21:14 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-05 11:21:19 [INFO] Silver charge : 0 lignes
+2026-05-05 11:21:19 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-05 11:21:28 [INFO] DM1 construit : 0 lignes
+2026-05-05 11:21:28 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-05 11:21:28 [ERROR] DATAMART - Erreur : 'DataFrame' object has no attribute 'sparkSession'
+2026-05-05 11:22:52 [INFO] ==================================================
+2026-05-05 11:22:52 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-05 11:22:52 [INFO] ==================================================
+2026-05-05 11:22:57 [INFO] Lecture depuis Parquet Silver...
+2026-05-05 11:23:06 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-05 11:23:15 [INFO] Silver charge : 100245 lignes
+2026-05-05 11:23:15 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-05 11:23:23 [INFO] DM1 construit : 41372 lignes
+2026-05-05 11:23:23 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-05 11:23:28 [INFO] DM2 construit : 0 lignes
+2026-05-05 11:23:28 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-05 11:23:31 [INFO] DM3 construit : 0 lignes
+2026-05-05 11:23:31 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-05 11:23:51 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-05 11:23:51 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-05 11:24:00 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-05 11:24:00 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-05 11:24:08 [INFO] MySQL OK : dm_prediction_retard
+2026-05-05 11:24:08 [INFO] ==================================================
+2026-05-05 11:24:08 [INFO] DATAMART - Succes
+2026-05-05 11:24:08 [INFO] ==================================================
+2026-05-05 11:24:08 [INFO] Pause 120s pour Spark UI...
+2026-05-05 11:35:28 [INFO] ==================================================
+2026-05-05 11:35:28 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-05 11:35:28 [INFO] ==================================================
+2026-05-05 11:35:34 [INFO] Lecture depuis Parquet Silver...
+2026-05-05 11:36:35 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-05 11:36:45 [INFO] Silver charge : 100217 lignes
+2026-05-05 11:36:45 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-05 11:36:53 [INFO] DM1 construit : 41372 lignes
+2026-05-05 11:36:53 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-05 11:36:57 [INFO] DM2 construit : 0 lignes
+2026-05-05 11:36:57 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-05 11:37:01 [INFO] DM3 construit : 0 lignes
+2026-05-05 11:37:01 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-05 11:37:24 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-05 11:37:24 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-05 11:37:34 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-05 11:37:34 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-05 11:37:45 [INFO] MySQL OK : dm_prediction_retard
+2026-05-05 11:37:45 [INFO] ==================================================
+2026-05-05 11:37:45 [INFO] DATAMART - Succes
+2026-05-05 11:37:45 [INFO] ==================================================
+2026-05-05 11:37:45 [INFO] Pause 120s pour Spark UI...
+2026-05-05 11:46:18 [INFO] ==================================================
+2026-05-05 11:46:18 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-05 11:46:18 [INFO] ==================================================
+2026-05-05 11:46:23 [INFO] Lecture depuis Parquet Silver...
+2026-05-05 11:46:32 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-05 11:46:43 [INFO] Silver charge : 100217 lignes
+2026-05-05 11:46:43 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-05 11:46:52 [INFO] DM1 construit : 41372 lignes
+2026-05-05 11:46:52 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-05 11:46:57 [INFO] DM2 construit : 4284 lignes
+2026-05-05 11:46:57 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-05 11:47:03 [INFO] DM3 construit : 0 lignes
+2026-05-05 11:47:03 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-05 11:47:36 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-05 11:47:36 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-05 11:47:59 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-05 11:47:59 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-05 11:48:14 [INFO] MySQL OK : dm_prediction_retard
+2026-05-05 11:48:14 [INFO] ==================================================
+2026-05-05 11:48:14 [INFO] DATAMART - Succes
+2026-05-05 11:48:14 [INFO] ==================================================
+2026-05-05 11:48:14 [INFO] Pause 120s pour Spark UI...
+2026-05-05 11:55:14 [INFO] ==================================================
+2026-05-05 11:55:14 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-05 11:55:14 [INFO] ==================================================
+2026-05-05 11:55:19 [INFO] Lecture depuis Parquet Silver...
+2026-05-05 11:55:32 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-05 11:55:46 [INFO] Silver charge : 100217 lignes
+2026-05-05 11:55:46 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-05 11:56:00 [INFO] DM1 construit : 41372 lignes
+2026-05-05 11:56:00 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-05 11:56:07 [INFO] DM2 construit : 4284 lignes
+2026-05-05 11:56:07 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-05 11:56:12 [INFO] DM3 construit : 1428 lignes
+2026-05-05 11:56:12 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-05 11:56:48 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-05 11:56:48 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-05 11:57:07 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-05 11:57:07 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-05 11:57:21 [INFO] MySQL OK : dm_prediction_retard
+2026-05-05 11:57:21 [INFO] ==================================================
+2026-05-05 11:57:21 [INFO] DATAMART - Succes
+2026-05-05 11:57:21 [INFO] ==================================================
+2026-05-05 11:57:21 [INFO] Pause 120s pour Spark UI...
+2026-05-12 16:02:56 [INFO] ==================================================
+2026-05-12 16:02:56 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-12 16:02:56 [INFO] ==================================================
+2026-05-12 16:03:09 [INFO] Lecture depuis Parquet Silver...
+2026-05-12 16:03:55 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-12 16:04:21 [INFO] Silver charge : 100205 lignes
+2026-05-12 16:04:21 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-12 16:04:53 [INFO] DM1 construit : 41373 lignes
+2026-05-12 16:04:53 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-12 16:05:10 [INFO] DM2 construit : 4284 lignes
+2026-05-12 16:05:11 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-12 16:05:25 [INFO] DM3 construit : 1428 lignes
+2026-05-12 16:05:25 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-12 16:06:13 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-12 16:06:13 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-12 16:06:44 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-12 16:06:44 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-12 16:07:08 [INFO] MySQL OK : dm_prediction_retard
+2026-05-12 16:07:08 [INFO] ==================================================
+2026-05-12 16:07:08 [INFO] DATAMART - Succes
+2026-05-12 16:07:08 [INFO] ==================================================
+2026-05-12 16:07:08 [INFO] Pause 120s pour Spark UI...
+2026-05-22 08:25:33 [INFO] ==================================================
+2026-05-22 08:25:33 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-22 08:25:33 [INFO] ==================================================
+2026-05-22 08:25:41 [INFO] Lecture depuis Parquet Silver...
+2026-05-22 08:26:36 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-22 08:26:48 [INFO] Silver charge : 100234 lignes
+2026-05-22 08:26:48 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-22 08:26:59 [INFO] DM1 construit : 41371 lignes
+2026-05-22 08:26:59 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-22 08:27:04 [INFO] DM2 construit : 4284 lignes
+2026-05-22 08:27:04 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-22 08:27:08 [INFO] DM3 construit : 1428 lignes
+2026-05-22 08:27:08 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-22 08:27:46 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-22 08:27:46 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-22 08:28:07 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-22 08:28:07 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-22 08:28:20 [INFO] MySQL OK : dm_prediction_retard
+2026-05-22 08:28:20 [INFO] ==================================================
+2026-05-22 08:28:20 [INFO] DATAMART - Succes
+2026-05-22 08:28:20 [INFO] ==================================================
+2026-05-22 08:28:20 [INFO] Pause 120s pour Spark UI...
+2026-05-22 08:30:58 [INFO] ==================================================
+2026-05-22 08:30:58 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-22 08:30:58 [INFO] ==================================================
+2026-05-22 08:31:03 [INFO] Lecture depuis Parquet Silver...
+2026-05-22 08:31:13 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-22 08:31:25 [INFO] Silver charge : 100234 lignes
+2026-05-22 08:31:25 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-22 08:31:38 [INFO] DM1 construit : 41371 lignes
+2026-05-22 08:31:38 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-22 08:31:44 [INFO] DM2 construit : 4284 lignes
+2026-05-22 08:31:44 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-22 08:31:49 [INFO] DM3 construit : 1428 lignes
+2026-05-22 08:31:49 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-22 08:32:15 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-22 08:32:15 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-22 08:32:38 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-22 08:32:38 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-22 08:32:53 [INFO] MySQL OK : dm_prediction_retard
+2026-05-22 08:32:53 [INFO] ==================================================
+2026-05-22 08:32:53 [INFO] DATAMART - Succes
+2026-05-22 08:32:53 [INFO] ==================================================
+2026-05-22 08:32:53 [INFO] Pause 120s pour Spark UI...
+2026-05-23 14:35:22 [INFO] ==================================================
+2026-05-23 14:35:22 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-23 14:35:22 [INFO] ==================================================
+2026-05-23 14:35:28 [INFO] Lecture depuis Parquet Silver...
+2026-05-23 14:35:39 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-23 14:35:51 [INFO] Silver charge : 100206 lignes
+2026-05-23 14:35:51 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-23 14:36:08 [INFO] DM1 construit : 41369 lignes
+2026-05-23 14:36:08 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-23 14:36:16 [INFO] DM2 construit : 4284 lignes
+2026-05-23 14:36:16 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-23 14:36:22 [INFO] DM3 construit : 1428 lignes
+2026-05-23 14:36:22 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-23 14:36:57 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-23 14:36:57 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-23 14:37:32 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-23 14:37:32 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-23 14:37:52 [INFO] MySQL OK : dm_prediction_retard
+2026-05-23 14:37:52 [INFO] ==================================================
+2026-05-23 14:37:52 [INFO] DATAMART - Succes
+2026-05-23 14:37:52 [INFO] ==================================================
+2026-05-23 14:37:52 [INFO] Pause 120s pour Spark UI...
+2026-05-23 14:38:07 [INFO] ==================================================
+2026-05-23 14:38:07 [INFO] DATAMART - Demarrage couche GOLD
+2026-05-23 14:38:07 [INFO] ==================================================
+2026-05-23 14:38:28 [INFO] Lecture depuis Parquet Silver...
+2026-05-23 14:40:03 [INFO] Persist Silver MEMORY_AND_DISK...
+2026-05-23 14:40:14 [INFO] Silver charge : 100206 lignes
+2026-05-23 14:40:14 [INFO] --- Construction DM1 : frequentation par gare ---
+2026-05-23 14:40:24 [INFO] DM1 construit : 41369 lignes
+2026-05-23 14:40:24 [INFO] --- Construction DM2 : performance reseau ---
+2026-05-23 14:40:30 [INFO] DM2 construit : 4284 lignes
+2026-05-23 14:40:30 [INFO] --- Construction DM3 : prediction retard meteo ---
+2026-05-23 14:40:36 [INFO] DM3 construit : 1428 lignes
+2026-05-23 14:40:36 [INFO] Ecriture PostgreSQL : dm_frequentation_gare
+2026-05-23 14:41:05 [INFO] PostgreSQL OK : dm_frequentation_gare
+2026-05-23 14:41:05 [INFO] Ecriture PostgreSQL : dm_performance_reseau
+2026-05-23 14:41:29 [INFO] PostgreSQL OK : dm_performance_reseau
+2026-05-23 14:41:29 [INFO] Ecriture MySQL : dm_prediction_retard
+2026-05-23 14:41:52 [INFO] MySQL OK : dm_prediction_retard
+2026-05-23 14:41:52 [INFO] ==================================================
+2026-05-23 14:41:52 [INFO] DATAMART - Succes
+2026-05-23 14:41:52 [INFO] ==================================================
+2026-05-23 14:41:52 [INFO] Pause 120s pour Spark UI...

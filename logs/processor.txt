@@ -1,0 +1,280 @@
+2026-05-05 10:15:28 [INFO] ==================================================
+2026-05-05 10:15:28 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-05 10:15:28 [INFO] ==================================================
+2026-05-05 10:15:34 [INFO] Lecture depuis bronze...
+2026-05-05 10:15:48 [INFO] --- Validation validations_gares ---
+2026-05-05 10:15:53 [INFO] Lignes initiales : 210000
+2026-05-05 10:15:55 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-05 10:15:56 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-05 10:15:58 [INFO] Regle 3 Date non nulle : 210000
+2026-05-05 10:15:59 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-05 10:16:04 [INFO] Regle 5 Deduplication : 204743
+2026-05-05 10:16:06 [INFO] Lignes rejetees : 5257
+2026-05-05 10:16:06 [INFO] --- Validation ponctualite_lignes ---
+2026-05-05 10:16:07 [INFO] ponctualite apres validation : 2008
+2026-05-05 10:16:07 [INFO] --- Validation meteo_idf ---
+2026-05-05 10:16:07 [ERROR] PROCESSOR - Erreur : cannot resolve '`time`' given input columns: [day, elevation, latitude, longitude, month, timezone, timezone_abbreviation, utc_offset_seconds, year];;
+'Filter isnotnull('time)
++- Relation[latitude#42,longitude#43,elevation#44,utc_offset_seconds#45,timezone#46,timezone_abbreviation#47,year#48,month#49,day#50] parquet
+
+2026-05-05 10:24:06 [INFO] ==================================================
+2026-05-05 10:24:06 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-05 10:24:06 [INFO] ==================================================
+2026-05-05 10:24:11 [INFO] Lecture depuis bronze...
+2026-05-05 10:24:28 [INFO] --- Validation validations_gares ---
+2026-05-05 10:24:33 [INFO] Lignes initiales : 210000
+2026-05-05 10:24:34 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-05 10:24:35 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-05 10:24:37 [INFO] Regle 3 Date non nulle : 210000
+2026-05-05 10:24:38 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-05 10:24:43 [INFO] Regle 5 Deduplication : 204743
+2026-05-05 10:24:45 [INFO] Lignes rejetees : 5257
+2026-05-05 10:24:45 [INFO] --- Validation ponctualite_lignes ---
+2026-05-05 10:24:46 [INFO] ponctualite apres validation : 2008
+2026-05-05 10:24:46 [INFO] --- Validation meteo_idf ---
+2026-05-05 10:24:47 [INFO] meteo apres validation : 11592
+2026-05-05 10:24:48 [INFO] Cache sur validations...
+2026-05-05 10:25:01 [INFO] Persist sur ponctualite...
+2026-05-05 10:25:02 [INFO] --- Jointure J1 : validations + ponctualite ---
+2026-05-05 10:25:06 [INFO] J1 terminee : 204743 lignes
+2026-05-05 10:25:06 [INFO] --- Jointure J2 : J1 + meteo ---
+2026-05-05 10:25:09 [INFO] J2 terminee : 204743 lignes
+2026-05-05 10:25:09 [INFO] --- Agregations ---
+2026-05-05 10:25:16 [INFO] Agregations terminees : 100245 lignes
+2026-05-05 10:25:16 [INFO] --- Window functions ---
+2026-05-05 10:25:16 [INFO] Window functions appliquees
+2026-05-05 10:25:16 [INFO] --- Ecriture Silver + Hive ---
+2026-05-05 10:25:36 [INFO] Parquet silver ecrit : hdfs://namenode:9000/lakehouse/silver/transport_enrichi
+2026-05-05 10:26:05 [INFO] Table Hive creee : silver_db.transport_enrichi
+2026-05-05 10:26:05 [INFO] ==================================================
+2026-05-05 10:26:05 [INFO] PROCESSOR - Succes
+2026-05-05 10:26:05 [INFO] ==================================================
+2026-05-05 10:26:05 [INFO] Pause 120s pour Spark UI...
+2026-05-05 11:26:16 [INFO] ==================================================
+2026-05-05 11:26:16 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-05 11:26:16 [INFO] ==================================================
+2026-05-05 11:26:23 [INFO] Lecture depuis bronze...
+2026-05-05 11:26:40 [INFO] --- Validation validations_gares ---
+2026-05-05 11:26:46 [INFO] Lignes initiales : 210000
+2026-05-05 11:26:48 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-05 11:26:50 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-05 11:26:51 [INFO] Regle 3 Date non nulle : 210000
+2026-05-05 11:26:52 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-05 11:26:57 [INFO] Regle 5 Deduplication : 204743
+2026-05-05 11:26:59 [INFO] Lignes rejetees : 5257
+2026-05-05 11:26:59 [INFO] --- Validation ponctualite_lignes ---
+2026-05-05 11:27:00 [INFO] ponctualite apres validation : 2008
+2026-05-05 11:27:00 [INFO] --- Validation meteo_idf ---
+2026-05-05 11:27:01 [INFO] meteo apres validation : 11592
+2026-05-05 11:27:02 [INFO] Cache sur validations...
+2026-05-05 11:27:14 [INFO] Persist sur ponctualite...
+2026-05-05 11:27:15 [INFO] --- Jointure J1 : validations + ponctualite ---
+2026-05-05 11:27:18 [INFO] J1 terminee : 204743 lignes
+2026-05-05 11:27:18 [INFO] --- Jointure J2 : J1 + meteo ---
+2026-05-05 11:27:20 [INFO] J2 terminee : 204743 lignes
+2026-05-05 11:27:20 [INFO] --- Agregations ---
+2026-05-05 11:27:25 [INFO] Agregations terminees : 100232 lignes
+2026-05-05 11:27:25 [INFO] --- Window functions ---
+2026-05-05 11:27:25 [INFO] Window functions appliquees
+2026-05-05 11:27:25 [INFO] --- Ecriture Silver + Hive ---
+2026-05-05 11:27:40 [INFO] Parquet silver ecrit : hdfs://namenode:9000/lakehouse/silver/transport_enrichi
+2026-05-05 11:27:58 [INFO] Table Hive creee : silver_db.transport_enrichi
+2026-05-05 11:27:58 [INFO] ==================================================
+2026-05-05 11:27:58 [INFO] PROCESSOR - Succes
+2026-05-05 11:27:58 [INFO] ==================================================
+2026-05-05 11:27:58 [INFO] Pause 120s pour Spark UI...
+2026-05-05 11:32:38 [INFO] ==================================================
+2026-05-05 11:32:38 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-05 11:32:38 [INFO] ==================================================
+2026-05-05 11:32:43 [INFO] Lecture depuis bronze...
+2026-05-05 11:32:56 [INFO] --- Validation validations_gares ---
+2026-05-05 11:33:01 [INFO] Lignes initiales : 210000
+2026-05-05 11:33:03 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-05 11:33:04 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-05 11:33:05 [INFO] Regle 3 Date non nulle : 210000
+2026-05-05 11:33:06 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-05 11:33:10 [INFO] Regle 5 Deduplication : 204743
+2026-05-05 11:33:12 [INFO] Lignes rejetees : 5257
+2026-05-05 11:33:12 [INFO] --- Validation ponctualite_lignes ---
+2026-05-05 11:33:13 [INFO] ponctualite apres validation : 2008
+2026-05-05 11:33:13 [INFO] --- Validation meteo_idf ---
+2026-05-05 11:33:14 [INFO] meteo apres validation : 11592
+2026-05-05 11:33:14 [INFO] Colonnes ponctualite : ['Date', 'Service', 'Ligne', 'Nom_de_la_ligne', 'Taux_de_ponctualit', "Nombre_de_voyageurs__l'heure_pour_un_voyageur_en_retard", 'year', 'month', 'day']
+2026-05-05 11:33:15 [INFO] ponctualite apres nettoyage : annee/mois extraits
+2026-05-05 11:33:16 [INFO] Nb lignes ponctualite : 2008
+2026-05-05 11:33:16 [INFO] Cache sur validations...
+2026-05-05 11:33:26 [INFO] Persist sur ponctualite...
+2026-05-05 11:33:29 [INFO] --- Jointure J1 : validations + ponctualite ---
+2026-05-05 11:33:33 [INFO] J1 terminee : 204743 lignes
+2026-05-05 11:33:33 [INFO] --- Jointure J2 : J1 + meteo ---
+2026-05-05 11:33:35 [INFO] J2 terminee : 204743 lignes
+2026-05-05 11:33:35 [INFO] --- Agregations ---
+2026-05-05 11:33:40 [INFO] Agregations terminees : 100217 lignes
+2026-05-05 11:33:40 [INFO] --- Window functions ---
+2026-05-05 11:33:40 [INFO] Window functions appliquees
+2026-05-05 11:33:40 [INFO] --- Ecriture Silver + Hive ---
+2026-05-05 11:34:00 [INFO] Parquet silver ecrit : hdfs://namenode:9000/lakehouse/silver/transport_enrichi
+2026-05-05 11:34:24 [INFO] Table Hive creee : silver_db.transport_enrichi
+2026-05-05 11:34:24 [INFO] ==================================================
+2026-05-05 11:34:24 [INFO] PROCESSOR - Succes
+2026-05-05 11:34:24 [INFO] ==================================================
+2026-05-05 11:34:24 [INFO] Pause 120s pour Spark UI...
+2026-05-12 15:58:15 [INFO] ==================================================
+2026-05-12 15:58:15 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-12 15:58:15 [INFO] ==================================================
+2026-05-12 15:58:34 [INFO] Lecture depuis bronze...
+2026-05-12 15:59:08 [INFO] --- Validation validations_gares ---
+2026-05-12 15:59:18 [INFO] Lignes initiales : 210000
+2026-05-12 15:59:21 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-12 15:59:23 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-12 15:59:26 [INFO] Regle 3 Date non nulle : 210000
+2026-05-12 15:59:27 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-12 15:59:36 [INFO] Regle 5 Deduplication : 204743
+2026-05-12 15:59:40 [INFO] Lignes rejetees : 5257
+2026-05-12 15:59:40 [INFO] --- Validation ponctualite_lignes ---
+2026-05-12 15:59:41 [INFO] ponctualite apres validation : 2008
+2026-05-12 15:59:41 [INFO] --- Validation meteo_idf ---
+2026-05-12 15:59:43 [INFO] meteo apres validation : 11592
+2026-05-12 15:59:43 [INFO] Colonnes ponctualite : ['Date', 'Service', 'Ligne', 'Nom_de_la_ligne', 'Taux_de_ponctualit', "Nombre_de_voyageurs__l'heure_pour_un_voyageur_en_retard", 'year', 'month', 'day']
+2026-05-12 15:59:45 [INFO] ponctualite apres nettoyage : annee/mois extraits
+2026-05-12 15:59:46 [INFO] Nb lignes ponctualite : 2008
+2026-05-12 15:59:47 [INFO] Cache sur validations...
+2026-05-12 16:00:06 [INFO] Persist sur ponctualite...
+2026-05-12 16:00:11 [INFO] --- Jointure J1 : validations + ponctualite ---
+2026-05-12 16:00:18 [INFO] J1 terminee : 204743 lignes
+2026-05-12 16:00:18 [INFO] --- Jointure J2 : J1 + meteo ---
+2026-05-12 16:00:22 [INFO] J2 terminee : 204743 lignes
+2026-05-12 16:00:22 [INFO] --- Agregations ---
+2026-05-12 16:00:29 [INFO] Agregations terminees : 100205 lignes
+2026-05-12 16:00:29 [INFO] --- Window functions ---
+2026-05-12 16:00:30 [INFO] Window functions appliquees
+2026-05-12 16:00:30 [INFO] --- Ecriture Silver + Hive ---
+2026-05-12 16:00:59 [INFO] Parquet silver ecrit : hdfs://namenode:9000/lakehouse/silver/transport_enrichi
+2026-05-12 16:01:32 [INFO] Table Hive creee : silver_db.transport_enrichi
+2026-05-12 16:01:32 [INFO] ==================================================
+2026-05-12 16:01:32 [INFO] PROCESSOR - Succes
+2026-05-12 16:01:32 [INFO] ==================================================
+2026-05-12 16:01:32 [INFO] Pause 120s pour Spark UI...
+2026-05-12 16:14:45 [INFO] ==================================================
+2026-05-12 16:14:45 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-12 16:14:45 [INFO] ==================================================
+2026-05-12 16:15:11 [INFO] Lecture depuis bronze...
+2026-05-12 16:15:56 [INFO] --- Validation validations_gares ---
+2026-05-12 16:16:12 [INFO] Lignes initiales : 210000
+2026-05-12 16:16:19 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-12 16:16:25 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-12 16:16:28 [INFO] Regle 3 Date non nulle : 210000
+2026-05-12 16:16:30 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-12 16:16:40 [INFO] Regle 5 Deduplication : 204743
+2026-05-12 16:16:44 [INFO] Lignes rejetees : 5257
+2026-05-12 16:16:44 [INFO] --- Validation ponctualite_lignes ---
+2026-05-12 16:16:47 [INFO] ponctualite apres validation : 2008
+2026-05-12 16:16:47 [INFO] --- Validation meteo_idf ---
+2026-05-12 16:16:49 [INFO] meteo apres validation : 11592
+2026-05-12 16:16:50 [INFO] Colonnes ponctualite : ['Date', 'Service', 'Ligne', 'Nom_de_la_ligne', 'Taux_de_ponctualit', "Nombre_de_voyageurs__l'heure_pour_un_voyageur_en_retard", 'year', 'month', 'day']
+2026-05-12 16:16:53 [INFO] Nb lignes ponctualite : 2008
+2026-05-12 16:16:54 [INFO] Cache sur validations...
+2026-05-12 16:17:27 [INFO] Persist sur ponctualite...
+2026-05-12 16:17:35 [INFO] --- Jointure J1 : validations + ponctualite ---
+2026-05-12 16:17:41 [INFO] J1 terminee : 204743 lignes
+2026-05-12 16:17:41 [INFO] --- Jointure J2 : J1 + meteo ---
+2026-05-12 16:17:47 [INFO] J2 terminee : 204743 lignes
+2026-05-12 16:17:47 [INFO] --- Agregations ---
+2026-05-12 16:17:56 [INFO] Agregations terminees : 100239 lignes
+2026-05-12 16:17:56 [INFO] --- Window functions ---
+2026-05-12 16:17:57 [INFO] Window functions appliquees
+2026-05-12 16:17:57 [INFO] --- Ecriture Silver + Hive External Table ---
+2026-05-12 16:18:22 [INFO] Parquet silver ecrit : hdfs://namenode:9000/lakehouse/silver/transport_enrichi
+2026-05-12 16:18:46 [INFO] External Table Hive creee : silver_db.transport_enrichi
+2026-05-12 16:18:46 [INFO] ==================================================
+2026-05-12 16:18:46 [INFO] PROCESSOR - Succes
+2026-05-12 16:18:46 [INFO] ==================================================
+2026-05-12 16:18:46 [INFO] Pause 120s pour Spark UI...
+2026-05-22 08:17:46 [INFO] ==================================================
+2026-05-22 08:17:46 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-22 08:17:46 [INFO] ==================================================
+2026-05-22 08:17:57 [INFO] Lecture depuis bronze...
+2026-05-22 08:18:18 [INFO] --- Validation validations_gares ---
+2026-05-22 08:18:24 [INFO] Lignes initiales : 210000
+2026-05-22 08:18:26 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-22 08:18:27 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-22 08:18:29 [INFO] Regle 3 Date non nulle : 210000
+2026-05-22 08:18:30 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-22 08:18:35 [INFO] Regle 5 Deduplication : 204743
+2026-05-22 08:18:38 [INFO] Lignes rejetees : 5257
+2026-05-22 08:18:38 [INFO] --- Validation ponctualite_lignes ---
+2026-05-22 08:18:38 [ERROR] PROCESSOR - Erreur : cannot resolve '`Taux_de_ponctualit`' given input columns: [date_col, day, ligne, month, nb_voyageurs, nom_ligne, service, taux_ponctualite, year];;
+'Filter ((cast('Taux_de_ponctualit as float) >= 0) AND (cast('Taux_de_ponctualit as float) <= 100))
++- Filter isnotnull(Ligne#26)
+   +- Relation[date_col#24,service#25,ligne#26,nom_ligne#27,taux_ponctualite#28,nb_voyageurs#29,year#30,month#31,day#32] parquet
+
+2026-05-22 08:22:24 [INFO] ==================================================
+2026-05-22 08:22:24 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-22 08:22:24 [INFO] ==================================================
+2026-05-22 08:22:31 [INFO] Lecture depuis bronze...
+2026-05-22 08:22:46 [INFO] --- Validation validations_gares ---
+2026-05-22 08:22:52 [INFO] Lignes initiales : 210000
+2026-05-22 08:22:54 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-22 08:22:55 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-22 08:22:57 [INFO] Regle 3 Date non nulle : 210000
+2026-05-22 08:22:58 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-22 08:23:05 [INFO] Regle 5 Deduplication : 204743
+2026-05-22 08:23:08 [INFO] Lignes rejetees : 5257
+2026-05-22 08:23:08 [INFO] --- Validation ponctualite_lignes ---
+2026-05-22 08:23:10 [INFO] ponctualite apres validation : 2008
+2026-05-22 08:23:10 [INFO] --- Validation meteo_idf ---
+2026-05-22 08:23:11 [INFO] meteo apres validation : 11592
+2026-05-22 08:23:12 [INFO] Colonnes ponctualite : ['date_col', 'service', 'ligne', 'nom_ligne', 'taux_ponctualite', 'nb_voyageurs', 'year', 'month', 'day']
+2026-05-22 08:23:13 [INFO] Nb lignes ponctualite : 2008
+2026-05-22 08:23:13 [INFO] Cache sur validations...
+2026-05-22 08:23:28 [INFO] Persist sur ponctualite...
+2026-05-22 08:23:30 [INFO] --- Jointure J1 : validations + ponctualite ---
+2026-05-22 08:23:34 [INFO] J1 terminee : 204743 lignes
+2026-05-22 08:23:34 [INFO] --- Jointure J2 : J1 + meteo ---
+2026-05-22 08:23:38 [INFO] J2 terminee : 204743 lignes
+2026-05-22 08:23:38 [INFO] --- Agregations ---
+2026-05-22 08:23:44 [INFO] Agregations terminees : 100234 lignes
+2026-05-22 08:23:44 [INFO] --- Window functions ---
+2026-05-22 08:23:44 [INFO] Window functions appliquees
+2026-05-22 08:23:44 [INFO] --- Ecriture Silver + Hive External Table ---
+2026-05-22 08:24:07 [INFO] Parquet silver ecrit : hdfs://namenode:9000/lakehouse/silver/transport_enrichi
+2026-05-22 08:24:23 [INFO] External Table Hive creee : silver_db.transport_enrichi
+2026-05-22 08:24:23 [INFO] ==================================================
+2026-05-22 08:24:23 [INFO] PROCESSOR - Succes
+2026-05-22 08:24:23 [INFO] ==================================================
+2026-05-22 08:24:23 [INFO] Pause 120s pour Spark UI...
+2026-05-23 14:27:15 [INFO] ==================================================
+2026-05-23 14:27:15 [INFO] PROCESSOR - Demarrage couche SILVER
+2026-05-23 14:27:15 [INFO] ==================================================
+2026-05-23 14:27:21 [INFO] Lecture depuis bronze...
+2026-05-23 14:27:34 [INFO] --- Validation validations_gares ---
+2026-05-23 14:27:39 [INFO] Lignes initiales : 210000
+2026-05-23 14:27:41 [INFO] Regle 1 Code_Gare non null : 210000
+2026-05-23 14:27:43 [INFO] Regle 2 Somme_de_Montants >= 0 : 210000
+2026-05-23 14:27:44 [INFO] Regle 3 Date non nulle : 210000
+2026-05-23 14:27:45 [INFO] Regle 4 Ligne non nulle : 210000
+2026-05-23 14:27:52 [INFO] Regle 5 Deduplication : 204743
+2026-05-23 14:27:54 [INFO] Lignes rejetees : 5257
+2026-05-23 14:27:54 [INFO] --- Validation ponctualite_lignes ---
+2026-05-23 14:27:55 [INFO] ponctualite apres validation : 2008
+2026-05-23 14:27:55 [INFO] --- Validation meteo_idf ---
+2026-05-23 14:27:56 [INFO] meteo apres validation : 11592
+2026-05-23 14:27:56 [INFO] Colonnes ponctualite : ['date_col', 'service', 'ligne', 'nom_ligne', 'taux_ponctualite', 'nb_voyageurs', 'year', 'month', 'day']
+2026-05-23 14:27:57 [INFO] Nb lignes ponctualite : 2008
+2026-05-23 14:27:57 [INFO] Cache sur validations...
+2026-05-23 14:28:11 [INFO] Persist sur ponctualite...
+2026-05-23 14:28:12 [INFO] --- Jointure J1 : validations + ponctualite ---
+2026-05-23 14:28:18 [INFO] J1 terminee : 204743 lignes
+2026-05-23 14:28:18 [INFO] --- Jointure J2 : J1 + meteo ---
+2026-05-23 14:28:22 [INFO] J2 terminee : 204743 lignes
+2026-05-23 14:28:22 [INFO] --- Agregations ---
+2026-05-23 14:28:30 [INFO] Agregations terminees : 100206 lignes
+2026-05-23 14:28:30 [INFO] --- Window functions ---
+2026-05-23 14:28:30 [INFO] Window functions appliquees
+2026-05-23 14:28:30 [INFO] --- Ecriture Silver + Hive External Table ---
+2026-05-23 14:28:51 [INFO] Parquet silver ecrit : hdfs://namenode:9000/lakehouse/silver/transport_enrichi
+2026-05-23 14:29:22 [INFO] External Table Hive creee : silver_db.transport_enrichi
+2026-05-23 14:29:22 [INFO] ==================================================
+2026-05-23 14:29:22 [INFO] PROCESSOR - Succes
+2026-05-23 14:29:22 [INFO] ==================================================
+2026-05-23 14:29:22 [INFO] Pause 120s pour Spark UI...

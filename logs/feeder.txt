@@ -1,0 +1,184 @@
+2026-05-05 09:11:35 [INFO] ==================================================
+2026-05-05 09:11:35 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-05 09:11:35 [INFO] ==================================================
+2026-05-05 09:11:45 [INFO] --- Ingestion validations_gares ---
+2026-05-05 09:11:45 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-05 09:12:16 [INFO] Colonnes detectees : ['Nom Gare', 'Code Gare', 'Type jour', 'Date', 'Annee', 'Ligne', 'Axe', 'Tranche horaire', 'Somme de Montants']
+2026-05-05 09:12:20 [INFO] validations_gares : 7328 lignes chargees
+2026-05-05 09:12:20 [ERROR] FEEDER - Erreur : 'ascii' codec can't encode character u'\xe8' in position 435: ordinal not in range(128)
+2026-05-05 09:54:11 [INFO] ==================================================
+2026-05-05 09:54:11 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-05 09:54:11 [INFO] ==================================================
+2026-05-05 09:54:22 [INFO] --- Ingestion validations_gares ---
+2026-05-05 09:54:22 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-05 09:54:45 [INFO] Colonnes detectees : ['\xc3\xaf\xc2\xbb\xc2\xbf\xc3\xaf\xc2\xbb\xc2\xbfNom Gare', 'Code Gare', 'Type jour', 'Date', 'Annee', 'Ligne', 'Axe', 'Tranche horaire', 'Somme de Montants']
+2026-05-05 09:54:54 [INFO] validations_gares : 210000 lignes chargees
+2026-05-05 09:54:54 [ERROR] FEEDER - Erreur : 'ascii' codec can't encode characters in position 126-131: ordinal not in range(128)
+2026-05-05 09:58:52 [INFO] ==================================================
+2026-05-05 09:58:52 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-05 09:58:52 [INFO] ==================================================
+2026-05-05 09:58:57 [INFO] --- Ingestion validations_gares ---
+2026-05-05 09:58:57 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-05 09:59:09 [INFO] Nb colonnes : 9
+2026-05-05 09:59:15 [INFO] validations_gares : 210000 lignes chargees
+2026-05-05 09:59:15 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-05 09:59:16 [ERROR] FEEDER - Erreur : Attribute name "Ã¯Â»Â¿Ã¯Â»Â¿Nom Gare" contains invalid character(s) among " ,;{}()\n\t=". Please use alias to rename it.;
+2026-05-05 10:00:14 [INFO] ==================================================
+2026-05-05 10:00:14 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-05 10:00:14 [INFO] ==================================================
+2026-05-05 10:00:20 [INFO] --- Ingestion validations_gares ---
+2026-05-05 10:00:20 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-05 10:00:35 [INFO] Nb colonnes : 9
+2026-05-05 10:00:41 [INFO] validations_gares : 210000 lignes chargees
+2026-05-05 10:00:41 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-05 10:00:42 [ERROR] FEEDER - Erreur : Attribute name "Nom Gare" contains invalid character(s) among " ,;{}()\n\t=". Please use alias to rename it.;
+2026-05-05 10:03:42 [INFO] ==================================================
+2026-05-05 10:03:42 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-05 10:03:42 [INFO] ==================================================
+2026-05-05 10:03:47 [INFO] --- Ingestion validations_gares ---
+2026-05-05 10:03:47 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-05 10:03:59 [ERROR] FEEDER - Erreur : 'ascii' codec can't decode byte 0xc3 in position 0: ordinal not in range(128)
+2026-05-05 10:05:27 [INFO] ==================================================
+2026-05-05 10:05:27 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-05 10:05:27 [INFO] ==================================================
+2026-05-05 10:05:33 [INFO] --- Ingestion validations_gares ---
+2026-05-05 10:05:33 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-05 10:05:46 [INFO] Nb colonnes : 9
+2026-05-05 10:05:46 [INFO] Colonnes : ['Nom_Gare', 'Code_Gare', 'Type_jour', 'Date', 'Annee', 'Ligne', 'Axe', 'Tranche_horaire', 'Somme_de_Montants']
+2026-05-05 10:05:52 [INFO] validations_gares : 210000 lignes
+2026-05-05 10:05:52 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-05 10:06:06 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-05 10:06:06 [INFO] --- Ingestion ponctualite_lignes ---
+2026-05-05 10:06:06 [INFO] Lecture CSV : file:///source/ponctualite_lignes.csv
+2026-05-05 10:06:06 [ERROR] FEEDER - Erreur : Path does not exist: file:/source/ponctualite_lignes.csv;
+2026-05-05 10:06:53 [INFO] ==================================================
+2026-05-05 10:06:53 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-05 10:06:53 [INFO] ==================================================
+2026-05-05 10:07:02 [INFO] --- Ingestion validations_gares ---
+2026-05-05 10:07:02 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-05 10:07:20 [INFO] Nb colonnes : 9
+2026-05-05 10:07:20 [INFO] Colonnes : ['Nom_Gare', 'Code_Gare', 'Type_jour', 'Date', 'Annee', 'Ligne', 'Axe', 'Tranche_horaire', 'Somme_de_Montants']
+2026-05-05 10:07:27 [INFO] validations_gares : 210000 lignes
+2026-05-05 10:07:27 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-05 10:07:38 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-05 10:07:38 [INFO] --- Ingestion ponctualite_lignes ---
+2026-05-05 10:07:38 [INFO] Lecture CSV : file:///source/ponctualite_lignes.csv
+2026-05-05 10:07:39 [INFO] Nb colonnes : 6
+2026-05-05 10:07:39 [INFO] Colonnes : ['Date', 'Service', 'Ligne', 'Nom_de_la_ligne', 'Taux_de_ponctualit', "Nombre_de_voyageurs__l'heure_pour_un_voyageur_en_retard"]
+2026-05-05 10:07:40 [INFO] ponctualite_lignes : 2009 lignes
+2026-05-05 10:07:40 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-05 10:07:41 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-05 10:07:41 [INFO] --- Ingestion meteo_idf ---
+2026-05-05 10:07:41 [INFO] Lecture CSV : file:///source/meteo_idf.csv
+2026-05-05 10:07:42 [INFO] Nb colonnes : 6
+2026-05-05 10:07:42 [INFO] Colonnes : ['latitude', 'longitude', 'elevation', 'utc_offset_seconds', 'timezone', 'timezone_abbreviation']
+2026-05-05 10:07:45 [INFO] meteo_idf : 11594 lignes
+2026-05-05 10:07:45 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-05 10:07:46 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-05 10:07:46 [INFO] ==================================================
+2026-05-05 10:07:46 [INFO] FEEDER - Succes | Total : 223603 lignes
+2026-05-05 10:07:46 [INFO] ==================================================
+2026-05-05 10:07:46 [INFO] Pause 120s pour Spark UI...
+2026-05-05 10:18:27 [INFO] ==================================================
+2026-05-05 10:18:27 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-05 10:18:27 [INFO] ==================================================
+2026-05-05 10:18:34 [INFO] --- Ingestion validations_gares ---
+2026-05-05 10:18:34 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-05 10:18:48 [INFO] Nb colonnes : 9
+2026-05-05 10:18:48 [INFO] Colonnes : ['Nom_Gare', 'Code_Gare', 'Type_jour', 'Date', 'Annee', 'Ligne', 'Axe', 'Tranche_horaire', 'Somme_de_Montants']
+2026-05-05 10:18:54 [INFO] validations_gares : 210000 lignes
+2026-05-05 10:18:54 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-05 10:19:03 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-05 10:19:03 [INFO] --- Ingestion ponctualite_lignes ---
+2026-05-05 10:19:03 [INFO] Lecture CSV : file:///source/ponctualite_lignes.csv
+2026-05-05 10:19:04 [INFO] Nb colonnes : 6
+2026-05-05 10:19:04 [INFO] Colonnes : ['Date', 'Service', 'Ligne', 'Nom_de_la_ligne', 'Taux_de_ponctualit', "Nombre_de_voyageurs__l'heure_pour_un_voyageur_en_retard"]
+2026-05-05 10:19:05 [INFO] ponctualite_lignes : 2009 lignes
+2026-05-05 10:19:05 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-05 10:19:07 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-05 10:19:07 [INFO] --- Ingestion meteo_idf ---
+2026-05-05 10:19:07 [INFO] Lecture CSV : file:///source/meteo_idf.csv
+2026-05-05 10:19:08 [INFO] Nb colonnes : 5
+2026-05-05 10:19:08 [INFO] Colonnes : ['time', 'temperature_2m__C', 'rain__mm', 'snowfall__cm', 'precipitation__mm']
+2026-05-05 10:19:09 [INFO] meteo_idf : 11592 lignes
+2026-05-05 10:19:09 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-05 10:19:11 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-05 10:19:11 [INFO] ==================================================
+2026-05-05 10:19:11 [INFO] FEEDER - Succes | Total : 223601 lignes
+2026-05-05 10:19:11 [INFO] ==================================================
+2026-05-05 10:19:11 [INFO] Pause 120s pour Spark UI...
+2026-05-22 08:07:41 [INFO] ==================================================
+2026-05-22 08:07:41 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-22 08:07:41 [INFO] ==================================================
+2026-05-22 08:07:48 [INFO] --- Ingestion Source 1 : validations_gares (CSV) ---
+2026-05-22 08:07:48 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-22 08:08:11 [INFO] Nb colonnes : 9
+2026-05-22 08:08:22 [INFO] validations_gares : 210000 lignes
+2026-05-22 08:08:22 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-22 08:08:40 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-22 08:08:40 [INFO] --- Ingestion Source 2 : ponctualite_lignes (PostgreSQL) ---
+2026-05-22 08:08:40 [INFO] Lecture PostgreSQL table : ponctualite_lignes
+2026-05-22 08:08:43 [INFO] PostgreSQL nb lignes : 2009
+2026-05-22 08:08:44 [INFO] ponctualite_lignes : 2009 lignes
+2026-05-22 08:08:44 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-22 08:08:46 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-22 08:08:46 [INFO] --- Ingestion Source 3 : meteo_idf (CSV) ---
+2026-05-22 08:08:46 [INFO] Lecture CSV : file:///source/meteo_idf.csv
+2026-05-22 08:08:47 [INFO] Nb colonnes : 5
+2026-05-22 08:08:48 [INFO] meteo_idf : 11592 lignes
+2026-05-22 08:08:48 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-22 08:08:51 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-22 08:08:51 [INFO] ==================================================
+2026-05-22 08:08:51 [INFO] FEEDER - Succes | Total : 223601 lignes
+2026-05-22 08:08:51 [INFO] ==================================================
+2026-05-22 08:08:51 [INFO] Pause 120s pour Spark UI...
+2026-05-23 14:08:34 [INFO] ==================================================
+2026-05-23 14:08:34 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-23 14:08:34 [INFO] ==================================================
+2026-05-23 14:08:48 [INFO] --- Ingestion Source 1 : validations_gares (CSV) ---
+2026-05-23 14:08:48 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-23 14:09:27 [INFO] Nb colonnes : 9
+2026-05-23 14:09:41 [INFO] validations_gares : 210000 lignes
+2026-05-23 14:09:41 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-23 14:10:03 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-23 14:10:03 [INFO] --- Ingestion Source 2 : ponctualite_lignes (PostgreSQL) ---
+2026-05-23 14:10:03 [INFO] Lecture PostgreSQL table : ponctualite_lignes
+2026-05-23 14:10:06 [INFO] PostgreSQL nb lignes : 2009
+2026-05-23 14:10:09 [INFO] ponctualite_lignes : 2009 lignes
+2026-05-23 14:10:09 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-23 14:10:12 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-23 14:10:12 [INFO] --- Ingestion Source 3 : meteo_idf (CSV) ---
+2026-05-23 14:10:12 [INFO] Lecture CSV : file:///source/meteo_idf.csv
+2026-05-23 14:10:14 [INFO] Nb colonnes : 5
+2026-05-23 14:10:17 [INFO] meteo_idf : 11592 lignes
+2026-05-23 14:10:17 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-23 14:10:20 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-23 14:10:20 [INFO] ==================================================
+2026-05-23 14:10:20 [INFO] FEEDER - Succes | Total : 223601 lignes
+2026-05-23 14:10:20 [INFO] ==================================================
+2026-05-23 14:10:20 [INFO] Pause 120s pour Spark UI...
+2026-05-23 14:15:04 [INFO] ==================================================
+2026-05-23 14:15:04 [INFO] FEEDER - Demarrage ingestion couche BRONZE
+2026-05-23 14:15:04 [INFO] ==================================================
+2026-05-23 14:15:10 [INFO] --- Ingestion Source 1 : validations_gares (CSV) ---
+2026-05-23 14:15:10 [INFO] Lecture CSV : file:///source/validations_gares.csv
+2026-05-23 14:15:27 [INFO] Nb colonnes : 9
+2026-05-23 14:15:34 [INFO] validations_gares : 210000 lignes
+2026-05-23 14:15:34 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-23 14:15:45 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/validations_gares
+2026-05-23 14:15:45 [INFO] --- Ingestion Source 2 : ponctualite_lignes (PostgreSQL) ---
+2026-05-23 14:15:45 [INFO] Lecture PostgreSQL table : ponctualite_lignes
+2026-05-23 14:15:46 [INFO] PostgreSQL nb lignes : 2009
+2026-05-23 14:15:47 [INFO] ponctualite_lignes : 2009 lignes
+2026-05-23 14:15:47 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-23 14:15:49 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/ponctualite_lignes
+2026-05-23 14:15:49 [INFO] --- Ingestion Source 3 : meteo_idf (CSV) ---
+2026-05-23 14:15:49 [INFO] Lecture CSV : file:///source/meteo_idf.csv
+2026-05-23 14:15:50 [INFO] Nb colonnes : 5
+2026-05-23 14:15:51 [INFO] meteo_idf : 11592 lignes
+2026-05-23 14:15:51 [INFO] Ecriture Parquet : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-23 14:15:53 [INFO] Ecriture terminee : hdfs://namenode:9000/lakehouse/bronze/meteo_idf
+2026-05-23 14:15:53 [INFO] ==================================================
+2026-05-23 14:15:53 [INFO] FEEDER - Succes | Total : 223601 lignes
+2026-05-23 14:15:53 [INFO] ==================================================
+2026-05-23 14:15:53 [INFO] Pause 120s pour Spark UI...
